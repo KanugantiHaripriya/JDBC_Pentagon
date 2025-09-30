@@ -1,0 +1,10 @@
+package DesignFactory;
+
+//implementation classes
+public class CNG implements Engine{
+
+	@Override
+	public void start() {
+		System.out.println("Car starts with CNG");
+	}
+}
